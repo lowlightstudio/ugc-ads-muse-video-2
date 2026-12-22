@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+ARTIST.md
+refs/
+renders/
+sets/
+character/
+performances/
+*.wav
+*.mp3
+*.mp4
+*.mov
+.env
+*.log
+node_modules/
